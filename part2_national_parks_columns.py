@@ -15,7 +15,7 @@ if not os.path.exists(file_name):
     exit()
 
 print(f"\nLoading file: {file_name}")
-df = pd.read_sas(file_name, format='sas7bdat')
+df = pd.read_sas(file_name, format='sas7bdat', encoding='latin1')  # decode text so values read 'NP', not b'NP'
 print(f"File loaded successfully!")
 print(f"   Rows: {len(df)}")
 print(f"   Columns: {len(df.columns)}")

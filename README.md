@@ -29,7 +29,7 @@ Completed as a team in the Business Analytics program at Seneca Polytechnic (BAN
 - Exports a cleaned CSV (`np_summary_processed.csv`)
 
 **Part 3 – Park type report (`part3_park_type_report.ipynb`)**
-- Maps park type codes (NP, NM, PRE, …) to readable categories
+- Decodes SAS text and maps park type codes (NP, NM, PRE, …) to readable categories: 63 monuments, 51 parks, 10 seashores, 8 preserves, 3 rivers
 - Builds a frequency table and bar chart
 
 **Part 4 – Customer queries (`part4_customer_queries.ipynb`)**
@@ -37,8 +37,8 @@ Completed as a team in the Business Analytics program at Seneca Polytechnic (BAN
 - Finds customers with no bank ID and a credit score above 700, sorted by income in dollar format
 - Finds employed customers born before 1941
 
-**Part 5 – Customer categories (`part5_customer_categories.ipynb`, `.pdf`)**
-- Groups credit scores into bands (Excellent, Good, Fair, Poor)
+**Part 5 – Customer categories (`part5_customer_categories.ipynb`)**
+- Groups 100,000 credit scores into bands (Excellent 750+, Good 700–749, Fair 650–699, Poor 550–649, Bad under 550), with missing scores kept as "unknown"
 - Creates a readable marital status column from single-letter codes
 
 ## Data

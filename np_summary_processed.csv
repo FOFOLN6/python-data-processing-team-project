@@ -1,136 +1,136 @@
 Reg,ParkName,DayVisits,OtherLodging,Acres,SqMiles,Camping
-b'A',b'Cape Krusenstern National Monument',15000.0,0.0,649096.15,"1,014","6,375"
-b'A',b'Kenai Fjords National Park',346534.0,0.0,669650.05,"1,046","2,162"
-b'A',b'Kobuk Valley National Park',15500.0,0.0,1750716.16,"2,735","7,050"
-b'A',b'Yukon-Charley Rivers National Preserve',1146.0,0.0,2523512.44,"3,943","3,063"
-b'A',b'Bering Land Bridge National Preserve',2642.0,0.0,2697391.01,"4,215","1,123"
-b'A',b'Noatak National Preserve',17000.0,0.0,6587071.39,"10,292","5,500"
-b'IM',b'Alibates Flint Quarries National Monument',8153.0,0.0,1370.97,2,0
-b'IM',b'Aztec Ruins National Monument',57692.0,0.0,318.4,0,0
-b'IM',b'Bandelier National Monument',198478.0,0.0,33676.67,53,"10,533"
-b'IM',b'Canyon De Chelly National Monument',821406.0,23259.0,83840.0,131,"11,918"
-b'IM',b'Capulin Volcano National Monument',60132.0,0.0,792.84,1,0
-b'IM',b'Casa Grande Ruins National Monument',75752.0,0.0,472.5,1,0
-b'IM',b'Cedar Breaks National Monument',899676.0,0.0,6154.6,10,"4,277"
-b'IM',b'Chiricahua National Monument',51277.0,0.0,12024.73,19,"11,674"
-b'IM',b'Colorado National Monument',391075.0,0.0,20536.39,32,"31,161"
-b'IM',b'Devils Tower National Monument',496210.0,0.0,1347.21,2,"17,383"
-b'IM',b'Dinosaur National Monument',304312.0,0.0,210281.92,329,"65,402"
-b'IM',b'El Malpais National Monument',157440.0,0.0,114347.11,179,0
-b'IM',b'El Morro National Monument',59422.0,0.0,1278.72,2,"2,995"
-b'IM',b'Florissant Fossil Beds National Monument',73564.0,0.0,5998.09,9,0
-b'IM',b'Fort Union National Monument',11953.0,0.0,720.6,1,0
-b'IM',b'Fossil Butte National Monument',20737.0,0.0,8198.0,13,0
-b'IM',b'Gila Cliff Dwellings National Monument',41519.0,0.0,533.13,1,0
-b'IM',b'Hovenweep National Monument',42862.0,0.0,784.93,1,"2,395"
-b'IM',b'Little Bighorn Battlefield National Monument',332328.0,0.0,765.34,1,0
-b'IM',b'Montezuma Castle National Monument',392168.0,0.0,1015.52,2,0
-b'IM',b'Natural Bridges National Monument',101843.0,0.0,7636.49,12,"7,015"
-b'IM',b'Navajo National Monument',65705.0,0.0,360.0,1,"3,377"
-b'IM',b'Organ Pipe Cactus National Monument',234186.0,0.0,330688.86,517,"27,178"
-b'IM',b'Rainbow Bridge National Monument',86369.0,0.0,160.0,0,0
-b'IM',b'Salinas Pueblo Missions National Monument',32414.0,0.0,1071.42,2,0
-b'IM',b'Sunset Crater Volcano National Monument',60233.0,0.0,3040.0,5,0
-b'IM',b'Timpanogos Cave National Monument',91261.0,0.0,250.0,0,0
-b'IM',b'Tonto National Monument',38048.0,0.0,1120.0,2,0
-b'IM',b'Tuzigoot National Monument',104604.0,0.0,811.89,1,0
-b'IM',b'Walnut Canyon National Monument',152444.0,0.0,3529.26,6,0
-b'IM',b'White Sands National Monument',555793.0,0.0,143733.25,225,"4,331"
-b'IM',b'Wupatki National Monument',223172.0,0.0,35422.13,55,8
-b'IM',b'Arches National Park',1585718.0,0.0,76678.98,120,"47,878"
-b'IM',b'Big Bend National Park',388290.0,48280.0,801163.21,"1,252","145,425"
-b'IM',b'Black Canyon of the Gunnison National Park',238018.0,0.0,30749.75,48,"32,884"
-b'IM',b'Bryce Canyon National Park',2365110.0,56844.0,35835.08,56,"103,644"
-b'IM',b'Canyonlands National Park',776218.0,0.0,337597.83,527,"108,028"
-b'IM',b'Capitol Reef National Park',1064904.0,0.0,241904.26,378,"43,420"
-b'IM',b'Carlsbad Caverns National Park',466773.0,0.0,46766.45,73,251
-b'IM',b'Glacier National Park',2946681.0,99550.0,1013128.94,"1,583","301,953"
-b'IM',b'Grand Canyon National Park',5969811.0,600307.0,1201647.03,"1,878","650,186"
-b'IM',b'Grand Teton National Park',3270076.0,196577.0,310043.96,484,"333,290"
-b'IM',b'Guadalupe Mountains National Park',181839.0,0.0,86367.1,135,"19,862"
-b'IM',b'Mesa Verde National Park',583527.0,26800.0,52485.17,82,"56,998"
-b'IM',b'Petrified Forest National Park',643274.0,0.0,221415.77,346,486
-b'IM',b'Pinnacles National Park',215555.0,0.0,26685.73,42,0
-b'IM',b'Rocky Mountain National Park',4517585.0,0.0,265795.2,415,"223,525"
-b'IM',b'Saguaro National Park',820426.0,0.0,91715.72,143,"1,868"
-b'IM',b'Yellowstone National Park',4257177.0,579227.0,2219790.71,"3,468","798,361"
-b'IM',b'Zion National Park',4295127.0,86456.0,147237.02,230,"236,418"
-b'IM',b'Padre Island National Seashore',634012.0,0.0,130434.27,204,"66,812"
-b'IM',b'Big Thicket National Preserve',192809.0,0.0,112500.81,176,"3,339"
-b'MW',b'Agate Fossil Beds National Monument',15555.0,0.0,3057.87,5,0
-b'MW',b'Effigy Mounds National Monument',77195.0,0.0,2526.39,4,0
-b'MW',b'George Washington Carver National Monument',46397.0,0.0,210.0,0,0
-b'MW',b'Grand Portage National Monument',95862.0,0.0,709.97,1,36
-b'MW',b'Jewel Cave National Monument',137275.0,0.0,1273.51,2,0
-b'MW',b'Petroglyph National Monument',124177.0,0.0,7209.3,11,0
-b'MW',b'Pipe Spring National Monument',46710.0,0.0,40.0,0,0
-b'MW',b'Scotts Bluff National Monument',130085.0,0.0,3004.73,5,0
-b'MW',b'Badlands National Park',996263.0,9875.0,242755.94,379,"57,975"
-b'MW',b'Cuyahoga Valley National Park',2423390.0,7797.0,32572.35,51,0
-b'MW',b'Hot Springs National Park',1544300.0,0.0,5549.1,9,"24,021"
-b'MW',b'Isle Royale National Park',24966.0,10128.0,571790.11,893,"25,935"
-b'MW',b'Theodore Roosevelt National Park',753880.0,0.0,70446.89,110,"32,797"
-b'MW',b'Voyageurs National Park',241912.0,3983.0,218200.15,341,"46,451"
-b'MW',b'Wind Cave National Park',617377.0,0.0,33970.84,53,"8,987"
-b'MW',b'Tallgrass Prairie National Preserve',29378.0,0.0,10882.67,17,0
-b'MW',b'Ozark National Scenic Riverways',1241480.0,0.0,80785.04,126,"87,152"
-b'MW',b'Buffalo National River',1785359.0,3150.0,94293.31,147,"85,131"
-b'NC',b'Pipestone National Monument',67489.0,0.0,281.78,0,0
-b'NE',b'African Burial Ground National Monument',46526.0,0.0,0.35,0,0
-b'NE',b'Booker T. Washington National Monument',23440.0,0.0,239.01,0,0
-b'NE',b'Castle Clinton National Monument',4812930.0,0.0,1.0,0,0
-b'NE',b'Fort Stanwix National Monument',94006.0,0.0,15.52,0,0
-b'NE',b'George Washington Birthplace National Monument',129750.0,0.0,653.18,1,0
-b'NE',b'Governors Island National Monument',522859.0,0.0,22.91,0,0
-b'NE',b'Statue of Liberty National Monument',4501547.0,0.0,58.38,0,0
-b'NE',b'Acadia National Park',3303393.0,0.0,49057.36,77,"201,741"
-b'NE',b'Shenandoah National Park',1437341.0,101538.0,199195.27,311,"229,674"
-b'NE',b'Assateague Island National Seashore',2267821.0,0.0,41346.5,65,"62,534"
-b'NE',b'Cape Cod National Seashore',4692796.0,3365.0,43608.43,68,0
-b'NE',b'Fire Island National Seashore',431303.0,0.0,19580.42,31,"4,056"
-b'NE',b'New River Gorge National River',1197931.0,0.0,72185.76,113,"5,491"
-b'PW',b'Cabrillo National Monument',959145.0,0.0,159.94,0,0
-b'PW',b'Devils Postpile National Monument',135404.0,0.0,800.19,1,0
-b'PW',b'Hagerman Fossil Beds National Monument',25982.0,0.0,4351.15,7,0
-b'PW',b'John Day Fossil Beds National Monument',210110.0,0.0,14062.02,22,0
-b'PW',b'Lava Beds National Monument',127699.0,0.0,46692.42,73,"10,406"
-b'PW',b'Muir Woods National Monument',1123121.0,0.0,553.55,1,0
-b'PW',b'Channel Islands National Park',364807.0,0.0,249561.0,390,"22,885"
-b'PW',b'Crater Lake National Park',756344.0,35871.0,183224.05,286,"61,747"
-b'PW',b'Death Valley National Park',1296283.0,24668.0,3373063.14,"5,270","217,495"
-b'PW',b'Great Basin National Park',144846.0,0.0,77180.0,121,"42,558"
-b'PW',b'Haleakala National Park',1263558.0,0.0,33264.62,52,"10,724"
-b'PW',b'Hawaii Volcanoes National Park',1887580.0,30606.0,323431.38,505,"11,302"
-b'PW',b'Joshua Tree National Park',2505286.0,0.0,790635.74,"1,235","319,568"
-b'PW',b'Kings Canyon National Park',607479.0,50079.0,461901.2,722,"155,222"
-b'PW',b'Lassen Volcanic National Park',536068.0,6182.0,106589.02,167,"96,432"
-b'PW',b'Mount Rainier National Park',1356913.0,42223.0,236381.64,369,"150,882"
-b'PW',b'North Cascades National Park',28646.0,0.0,504780.94,789,"25,516"
-b'PW',b'Olympic National Park',3390221.0,85450.0,922650.1,"1,442","310,980"
-b'PW',b'Redwood National Park',536297.0,0.0,138999.97,217,"9,660"
-b'PW',b'Sequoia National Park',1254688.0,63940.0,404062.63,631,"255,693"
-b'PW',b'Yosemite National Park',5028868.0,743546.0,761747.5,"1,190","1,084,164"
-b'PW',b'Point Reyes National Seashore',2438442.0,10347.0,71055.41,111,"43,412"
-b'PW',b'Mojave National Preserve',585635.0,0.0,1542775.8,"2,411","2,962"
-b'SE',b'Buck Island Reef National Monument',38929.0,0.0,19015.47,30,0
-b'SE',b'Castillo De San Marcos National Monument',854664.0,0.0,19.38,0,0
-b'SE',b'Fort Frederica National Monument',192906.0,0.0,284.49,0,0
-b'SE',b'Fort Matanzas National Monument',557810.0,0.0,300.11,0,0
-b'SE',b'Fort Pulaski National Monument',344921.0,0.0,5623.1,9,0
-b'SE',b'Fort Sumter National Monument',888330.0,0.0,234.74,0,0
-b'SE',b'Ocmulgee National Monument',162260.0,0.0,703.7,1,0
-b'SE',b'Russell Cave National Monument',24649.0,0.0,310.45,0,0
-b'SE',b'Biscayne National Park',514709.0,0.0,172971.11,270,"2,522"
-b'SE',b'Congaree National Park',143843.0,0.0,26275.82,41,286
-b'SE',b'Dry Tortugas National Park',73661.0,0.0,64701.22,101,"5,934"
-b'SE',b'Everglades National Park',930907.0,0.0,1400539.3,"2,188","31,935"
-b'SE',b'Great Smoky Mountains National Park',11312786.0,11493.0,522426.88,816,"411,603"
-b'SE',b'Little River Canyon National Preserve',462700.0,0.0,15288.53,24,0
-b'SE',b'Mammoth Cave National Park',586514.0,16365.0,52830.19,83,"60,972"
-b'SE',b'Virgin Islands National Park',411343.0,14214.0,14948.46,23,"15,842"
-b'SE',b'Canaveral National Seashore',1629944.0,0.0,57661.69,90,"2,636"
-b'SE',b'Cape Hatteras National Seashore',2411711.0,0.0,30350.65,47,"66,062"
-b'SE',b'Cape Lookout National Seashore',458000.0,10118.0,28243.36,44,"37,197"
-b'SE',b'Cumberland Island National Seashore',61896.0,0.0,36346.83,57,"19,163"
-b'SE',b'Gulf Islands National Seashore',4771309.0,0.0,138305.52,216,"178,701"
-b'SE',b'Big Cypress National Preserve',1102148.0,0.0,574453.32,898,"17,714"
+A,Cape Krusenstern National Monument,15000.0,0.0,649096.15,"1,014","6,375"
+A,Kenai Fjords National Park,346534.0,0.0,669650.05,"1,046","2,162"
+A,Kobuk Valley National Park,15500.0,0.0,1750716.16,"2,735","7,050"
+A,Yukon-Charley Rivers National Preserve,1146.0,0.0,2523512.44,"3,943","3,063"
+A,Bering Land Bridge National Preserve,2642.0,0.0,2697391.01,"4,215","1,123"
+A,Noatak National Preserve,17000.0,0.0,6587071.39,"10,292","5,500"
+IM,Alibates Flint Quarries National Monument,8153.0,0.0,1370.97,2,0
+IM,Aztec Ruins National Monument,57692.0,0.0,318.4,0,0
+IM,Bandelier National Monument,198478.0,0.0,33676.67,53,"10,533"
+IM,Canyon De Chelly National Monument,821406.0,23259.0,83840.0,131,"11,918"
+IM,Capulin Volcano National Monument,60132.0,0.0,792.84,1,0
+IM,Casa Grande Ruins National Monument,75752.0,0.0,472.5,1,0
+IM,Cedar Breaks National Monument,899676.0,0.0,6154.6,10,"4,277"
+IM,Chiricahua National Monument,51277.0,0.0,12024.73,19,"11,674"
+IM,Colorado National Monument,391075.0,0.0,20536.39,32,"31,161"
+IM,Devils Tower National Monument,496210.0,0.0,1347.21,2,"17,383"
+IM,Dinosaur National Monument,304312.0,0.0,210281.92,329,"65,402"
+IM,El Malpais National Monument,157440.0,0.0,114347.11,179,0
+IM,El Morro National Monument,59422.0,0.0,1278.72,2,"2,995"
+IM,Florissant Fossil Beds National Monument,73564.0,0.0,5998.09,9,0
+IM,Fort Union National Monument,11953.0,0.0,720.6,1,0
+IM,Fossil Butte National Monument,20737.0,0.0,8198.0,13,0
+IM,Gila Cliff Dwellings National Monument,41519.0,0.0,533.13,1,0
+IM,Hovenweep National Monument,42862.0,0.0,784.93,1,"2,395"
+IM,Little Bighorn Battlefield National Monument,332328.0,0.0,765.34,1,0
+IM,Montezuma Castle National Monument,392168.0,0.0,1015.52,2,0
+IM,Natural Bridges National Monument,101843.0,0.0,7636.49,12,"7,015"
+IM,Navajo National Monument,65705.0,0.0,360.0,1,"3,377"
+IM,Organ Pipe Cactus National Monument,234186.0,0.0,330688.86,517,"27,178"
+IM,Rainbow Bridge National Monument,86369.0,0.0,160.0,0,0
+IM,Salinas Pueblo Missions National Monument,32414.0,0.0,1071.42,2,0
+IM,Sunset Crater Volcano National Monument,60233.0,0.0,3040.0,5,0
+IM,Timpanogos Cave National Monument,91261.0,0.0,250.0,0,0
+IM,Tonto National Monument,38048.0,0.0,1120.0,2,0
+IM,Tuzigoot National Monument,104604.0,0.0,811.89,1,0
+IM,Walnut Canyon National Monument,152444.0,0.0,3529.26,6,0
+IM,White Sands National Monument,555793.0,0.0,143733.25,225,"4,331"
+IM,Wupatki National Monument,223172.0,0.0,35422.13,55,8
+IM,Arches National Park,1585718.0,0.0,76678.98,120,"47,878"
+IM,Big Bend National Park,388290.0,48280.0,801163.21,"1,252","145,425"
+IM,Black Canyon of the Gunnison National Park,238018.0,0.0,30749.75,48,"32,884"
+IM,Bryce Canyon National Park,2365110.0,56844.0,35835.08,56,"103,644"
+IM,Canyonlands National Park,776218.0,0.0,337597.83,527,"108,028"
+IM,Capitol Reef National Park,1064904.0,0.0,241904.26,378,"43,420"
+IM,Carlsbad Caverns National Park,466773.0,0.0,46766.45,73,251
+IM,Glacier National Park,2946681.0,99550.0,1013128.94,"1,583","301,953"
+IM,Grand Canyon National Park,5969811.0,600307.0,1201647.03,"1,878","650,186"
+IM,Grand Teton National Park,3270076.0,196577.0,310043.96,484,"333,290"
+IM,Guadalupe Mountains National Park,181839.0,0.0,86367.1,135,"19,862"
+IM,Mesa Verde National Park,583527.0,26800.0,52485.17,82,"56,998"
+IM,Petrified Forest National Park,643274.0,0.0,221415.77,346,486
+IM,Pinnacles National Park,215555.0,0.0,26685.73,42,0
+IM,Rocky Mountain National Park,4517585.0,0.0,265795.2,415,"223,525"
+IM,Saguaro National Park,820426.0,0.0,91715.72,143,"1,868"
+IM,Yellowstone National Park,4257177.0,579227.0,2219790.71,"3,468","798,361"
+IM,Zion National Park,4295127.0,86456.0,147237.02,230,"236,418"
+IM,Padre Island National Seashore,634012.0,0.0,130434.27,204,"66,812"
+IM,Big Thicket National Preserve,192809.0,0.0,112500.81,176,"3,339"
+MW,Agate Fossil Beds National Monument,15555.0,0.0,3057.87,5,0
+MW,Effigy Mounds National Monument,77195.0,0.0,2526.39,4,0
+MW,George Washington Carver National Monument,46397.0,0.0,210.0,0,0
+MW,Grand Portage National Monument,95862.0,0.0,709.97,1,36
+MW,Jewel Cave National Monument,137275.0,0.0,1273.51,2,0
+MW,Petroglyph National Monument,124177.0,0.0,7209.3,11,0
+MW,Pipe Spring National Monument,46710.0,0.0,40.0,0,0
+MW,Scotts Bluff National Monument,130085.0,0.0,3004.73,5,0
+MW,Badlands National Park,996263.0,9875.0,242755.94,379,"57,975"
+MW,Cuyahoga Valley National Park,2423390.0,7797.0,32572.35,51,0
+MW,Hot Springs National Park,1544300.0,0.0,5549.1,9,"24,021"
+MW,Isle Royale National Park,24966.0,10128.0,571790.11,893,"25,935"
+MW,Theodore Roosevelt National Park,753880.0,0.0,70446.89,110,"32,797"
+MW,Voyageurs National Park,241912.0,3983.0,218200.15,341,"46,451"
+MW,Wind Cave National Park,617377.0,0.0,33970.84,53,"8,987"
+MW,Tallgrass Prairie National Preserve,29378.0,0.0,10882.67,17,0
+MW,Ozark National Scenic Riverways,1241480.0,0.0,80785.04,126,"87,152"
+MW,Buffalo National River,1785359.0,3150.0,94293.31,147,"85,131"
+NC,Pipestone National Monument,67489.0,0.0,281.78,0,0
+NE,African Burial Ground National Monument,46526.0,0.0,0.35,0,0
+NE,Booker T. Washington National Monument,23440.0,0.0,239.01,0,0
+NE,Castle Clinton National Monument,4812930.0,0.0,1.0,0,0
+NE,Fort Stanwix National Monument,94006.0,0.0,15.52,0,0
+NE,George Washington Birthplace National Monument,129750.0,0.0,653.18,1,0
+NE,Governors Island National Monument,522859.0,0.0,22.91,0,0
+NE,Statue of Liberty National Monument,4501547.0,0.0,58.38,0,0
+NE,Acadia National Park,3303393.0,0.0,49057.36,77,"201,741"
+NE,Shenandoah National Park,1437341.0,101538.0,199195.27,311,"229,674"
+NE,Assateague Island National Seashore,2267821.0,0.0,41346.5,65,"62,534"
+NE,Cape Cod National Seashore,4692796.0,3365.0,43608.43,68,0
+NE,Fire Island National Seashore,431303.0,0.0,19580.42,31,"4,056"
+NE,New River Gorge National River,1197931.0,0.0,72185.76,113,"5,491"
+PW,Cabrillo National Monument,959145.0,0.0,159.94,0,0
+PW,Devils Postpile National Monument,135404.0,0.0,800.19,1,0
+PW,Hagerman Fossil Beds National Monument,25982.0,0.0,4351.15,7,0
+PW,John Day Fossil Beds National Monument,210110.0,0.0,14062.02,22,0
+PW,Lava Beds National Monument,127699.0,0.0,46692.42,73,"10,406"
+PW,Muir Woods National Monument,1123121.0,0.0,553.55,1,0
+PW,Channel Islands National Park,364807.0,0.0,249561.0,390,"22,885"
+PW,Crater Lake National Park,756344.0,35871.0,183224.05,286,"61,747"
+PW,Death Valley National Park,1296283.0,24668.0,3373063.14,"5,270","217,495"
+PW,Great Basin National Park,144846.0,0.0,77180.0,121,"42,558"
+PW,Haleakala National Park,1263558.0,0.0,33264.62,52,"10,724"
+PW,Hawaii Volcanoes National Park,1887580.0,30606.0,323431.38,505,"11,302"
+PW,Joshua Tree National Park,2505286.0,0.0,790635.74,"1,235","319,568"
+PW,Kings Canyon National Park,607479.0,50079.0,461901.2,722,"155,222"
+PW,Lassen Volcanic National Park,536068.0,6182.0,106589.02,167,"96,432"
+PW,Mount Rainier National Park,1356913.0,42223.0,236381.64,369,"150,882"
+PW,North Cascades National Park,28646.0,0.0,504780.94,789,"25,516"
+PW,Olympic National Park,3390221.0,85450.0,922650.1,"1,442","310,980"
+PW,Redwood National Park,536297.0,0.0,138999.97,217,"9,660"
+PW,Sequoia National Park,1254688.0,63940.0,404062.63,631,"255,693"
+PW,Yosemite National Park,5028868.0,743546.0,761747.5,"1,190","1,084,164"
+PW,Point Reyes National Seashore,2438442.0,10347.0,71055.41,111,"43,412"
+PW,Mojave National Preserve,585635.0,0.0,1542775.8,"2,411","2,962"
+SE,Buck Island Reef National Monument,38929.0,0.0,19015.47,30,0
+SE,Castillo De San Marcos National Monument,854664.0,0.0,19.38,0,0
+SE,Fort Frederica National Monument,192906.0,0.0,284.49,0,0
+SE,Fort Matanzas National Monument,557810.0,0.0,300.11,0,0
+SE,Fort Pulaski National Monument,344921.0,0.0,5623.1,9,0
+SE,Fort Sumter National Monument,888330.0,0.0,234.74,0,0
+SE,Ocmulgee National Monument,162260.0,0.0,703.7,1,0
+SE,Russell Cave National Monument,24649.0,0.0,310.45,0,0
+SE,Biscayne National Park,514709.0,0.0,172971.11,270,"2,522"
+SE,Congaree National Park,143843.0,0.0,26275.82,41,286
+SE,Dry Tortugas National Park,73661.0,0.0,64701.22,101,"5,934"
+SE,Everglades National Park,930907.0,0.0,1400539.3,"2,188","31,935"
+SE,Great Smoky Mountains National Park,11312786.0,11493.0,522426.88,816,"411,603"
+SE,Little River Canyon National Preserve,462700.0,0.0,15288.53,24,0
+SE,Mammoth Cave National Park,586514.0,16365.0,52830.19,83,"60,972"
+SE,Virgin Islands National Park,411343.0,14214.0,14948.46,23,"15,842"
+SE,Canaveral National Seashore,1629944.0,0.0,57661.69,90,"2,636"
+SE,Cape Hatteras National Seashore,2411711.0,0.0,30350.65,47,"66,062"
+SE,Cape Lookout National Seashore,458000.0,10118.0,28243.36,44,"37,197"
+SE,Cumberland Island National Seashore,61896.0,0.0,36346.83,57,"19,163"
+SE,Gulf Islands National Seashore,4771309.0,0.0,138305.52,216,"178,701"
+SE,Big Cypress National Preserve,1102148.0,0.0,574453.32,898,"17,714"
