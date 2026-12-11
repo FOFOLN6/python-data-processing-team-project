@@ -5,7 +5,7 @@ print("=" * 60)
 print("NP_SUMMARY - Part 2 Data Processing")
 print("=" * 60)
 
-file_name = 'np_summary (1).sas7bdat'
+file_name = 'np_summary.sas7bdat'
 
 if not os.path.exists(file_name):
     print(f"ERROR: File '{file_name}' not found!")
